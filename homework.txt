@@ -1,0 +1,1 @@
+Tasks: -create a new branch in your GitHub repository -find one of the projects and clone it to your local repository -create a new file called homework.txt and write this homework on it. -push the whole contents on your new branch 
